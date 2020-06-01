@@ -17,8 +17,9 @@ Et puis évidemment:
 * [ ] Plein d'eau
 * [ ] Des graines, des barres
 * [ ] Le pique-nique
+* [ ] Un thermos de thé
 * [ ] La crème solaire
-* [ ] De quoi avoir chaud si besoin :)
+* [ ] De quoi avoir chaud si besoin (gants, bonnet, doudoune, coupe-vent...) :)
 
 ## Bonus
 * [ ] 1 anneau de sangle
