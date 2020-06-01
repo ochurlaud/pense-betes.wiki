@@ -5,7 +5,7 @@
 
 ### Minimum
 Par personne: 
-* [ ] 7 mousquetons à vis
+* [ ] 6 mousquetons à vis
 * [ ] 1 reverso (ou 1 système d'assurage réversible + 1 système de descente)
 * [ ] 1 ou 2 anneaux de sangle
 * [ ] 1 vache
