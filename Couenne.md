@@ -4,10 +4,10 @@
 Par cordée:
 * [ ] 1 corde à simple
 * [ ] 1 système d'assurage
-* [ ] 3 mousqueton à vis (1 assurage, 1 manip, 1 vache) 
-* [ ] Au moins 1 vache (ou équivalent)
+* [ ] 3 mousquetons à vis (1 assurage, 1 manip, 1 vache) 
+* [ ] au moins 1 vache (ou équivalent)
 * [ ] 2 baudriers
-* [ ] N dégaines
+* [ ] N dégaines (selon topo)
 * [ ] De la pof pour les fragiles
 * [ ] Des casques pour tout le monde
 * [ ] Des chaussons (c'est mieux avec)
@@ -26,7 +26,7 @@ Et puis évidemment:
 * [ ] Des mousquetons en plus
 * [ ] Du strap-à-doigts-fragiles
 
-... et pour ceux se croient plus forts qu'ils le sont.... 
+... et pour ceux se croient plus forts qu'ils ne le sont.... 
 
 * 1 réchappe:
   * [ ] 1 maillon rapide,
