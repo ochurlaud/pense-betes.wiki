@@ -19,7 +19,7 @@ Et puis évidemment:
 * [ ] Le pique-nique
 * [ ] Un thermos de thé
 * [ ] La crème solaire
-* [ ] De quoi avoir chaud si besoin (gants, bonnet, doudoune, coupe-vent...) :)
+* [ ] De quoi avoir chaud si besoin (boeuf gants, bonnet, doudoune, coupe-vent...) :)
 
 ## Bonus
 * [ ] 1 anneau de sangle
