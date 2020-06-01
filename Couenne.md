@@ -22,6 +22,7 @@ Et puis évidemment:
 
 ## Bonus
 * [ ] 1 anneau de sangle
+* [ ] Des mousquetons en plus
 * [ ] Du strap-à-doigts-fragiles
 
 ... et pour ceux se croient plus forts qu'ils le sont.... 
