@@ -29,7 +29,6 @@ Sur plusieurs jours:
 * [ ] Antidiarrhéiques
 * [ ] Epingles à nourrice – pratiques pour retirer une épine (une fois désinfectées) ou faire tenir des bandages.
 
-
 Bonus: 
 * Petit mémo premiers secours. Peut être pratique en cas de panique.
 
