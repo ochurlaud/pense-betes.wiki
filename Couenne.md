@@ -28,7 +28,7 @@ Et puis évidemment:
 
 ... et pour ceux se croient plus forts qu'ils ne le sont.... 
 
-* 1 réchappe:
+* 1 réchappe :
   * [ ] 1 maillon rapide,
   * [ ] 1 machard
   * [ ] 2 mousquetons à vis
