@@ -13,7 +13,7 @@ Par personne:
 * [ ] 1 baudrier
 * [ ] 1 casque
 * [ ] 1 paire de cordes à double (pour la cordée)
-* [ ] N dégaines (pour la cordée)
+* [ ] N dégaines (pour la cordée) (~ 15 suffisent en général)
 * [ ] De la pof
 * [ ] Des chaussons
 * (+) les bonus
