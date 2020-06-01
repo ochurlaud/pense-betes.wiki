@@ -1,9 +1,9 @@
 # Grande voie
+[[la liste | grande-voie#la-liste]] | [[la description détaillée | grande-voie#description-détaillée]] 
 
 ## La liste
 
 ### Minimum
-
 Par personne: 
 * [ ] 7 mousquetons à vis
 * [ ] 1 reverso (ou 1 système d'assurage réversible + 1 système de descente)
