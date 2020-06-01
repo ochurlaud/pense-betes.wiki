@@ -8,11 +8,14 @@ Par cordée:
 * [ ] Au moins 1 vache (ou équivalent)
 * [ ] 2 baudriers
 * [ ] N dégaines
+* [ ] De la pof pour les fragiles
 * [ ] Des casques pour tout le monde
 * [ ] Des chaussons (c'est mieux avec)
 * [ ] La [[trousse à pharmacie]]
-## Bonus: 
+
+## Bonus
 * [ ] 1 anneau de sangle
+* [ ] Du strap-à-doigts-fragiles
 
 ... et pour ceux se croient plus forts qu'ils le sont.... 
 
