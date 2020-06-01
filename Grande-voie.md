@@ -22,6 +22,7 @@ Et évidemment dans le *petit* sac-à-dos:
 * [ ] crème solaire
 * [ ] poche à eau
 * [ ] un max de barres
+* [ ] boeuf, lunettes de soleil, de quoi avoir chaud, ...
 * [ ] la [[trousse à pharmacie]] (pour la cordée) 
 
 ### Nécessaire mais moins 
