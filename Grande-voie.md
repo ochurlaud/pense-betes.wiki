@@ -27,13 +27,13 @@ Et évidemment dans le *petit* sac-à-dos:
 
 ### Nécessaire mais moins 
 * appareil photo "perdable"
-* strap pour doigts fragile
+* strap pour doigts fragiles
 * des chaussures légères pour redescendre
 
 ### Bonus
 * mousquetons supplémentaires,
 * anneaux de sangles supplémentaires
-* quelques friends et/ou coinceurs
+* quelques friends et autres coinceurs
 * autobloquant type [Petzel Basic](https://www.petzl.com/FR/fr/Sport/Bloqueurs/BASIC)
 * talkies-walkies (si si ça se fait!!)
 * ...
