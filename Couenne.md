@@ -31,5 +31,5 @@ Et puis évidemment:
 * 1 réchappe:
   * [ ] 1 maillon rapide,
   * [ ] 1 machard
-  * [ ] 2 mousqueton vis
+  * [ ] 2 mousquetons à vis
   * [ ] 1 système de descente (réverso, huit, ...)
