@@ -1,2 +1,2 @@
-[[Matos Escalade]] 
-[[Trousse à pharmacie]] 
+* [[Matos Escalade]] 
+* [[Trousse à pharmacie]] 
