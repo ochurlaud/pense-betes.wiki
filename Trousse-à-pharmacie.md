@@ -10,7 +10,7 @@ De quoi charcuter:
 * [ ] Aiguille – pratique pour retirer une épine une fois désinfectée. Peut faire partie du kit de réparation.
 * [ ] Petite paire de ciseaux
 * [ ] Tire-tiques
-* [ ] Gants en nitrile (éventuellement latex si pas d’allergies)
+* [ ] Gants en nitrile (éventuellement latex si pas d’allergie)
 
 De quoi réparer:
 * [ ] Ruban adhésif
@@ -31,7 +31,5 @@ Sur plusieurs jours:
 
 Bonus: 
 * Petit mémo premiers secours. Peut être pratique en cas de panique.
-
-Bonus: Petit mémo premiers secours. Ce n’est pas indispensable si vous avez tout en tête, mais ça peut être pratique en cas de panique.
 
 **Source:** https://www.randonner-malin.com/contenu-trousse-de-secours-de-randonnee/
