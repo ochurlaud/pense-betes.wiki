@@ -12,7 +12,7 @@ Par personne:
 * [ ] 1 machard
 * [ ] 1 baudrier
 * [ ] 1 casque
-* [ ] 1 paire de corde à double (pour la cordée)
+* [ ] 1 paire de cordes à double (pour la cordée)
 * [ ] N dégaines (pour la cordée)
 * [ ] De la pof
 * [ ] Des chaussons
