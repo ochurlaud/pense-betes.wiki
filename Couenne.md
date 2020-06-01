@@ -9,8 +9,8 @@ Par cordée:
 * [ ] 2 baudriers
 * [ ] N dégaines
 * [ ] Des casques pour tout le monde
-* [ ] Des chaussons (c'est mieux)
-
+* [ ] Des chaussons (c'est mieux avec)
+* [ ] La [[trousse à pharmacie]]
 ## Bonus: 
 * [ ] 1 anneau de sangle
 
