@@ -1,7 +1,7 @@
 # Couenne
 ## Minimum
 
-Par cordée: 
+Par cordée:
 * [ ] 1 corde à simple
 * [ ] 1 système d'assurage
 * [ ] 3 mousqueton à vis (1 assurage, 1 manip, 1 vache) 
@@ -12,6 +12,13 @@ Par cordée:
 * [ ] Des casques pour tout le monde
 * [ ] Des chaussons (c'est mieux avec)
 * [ ] La [[trousse à pharmacie]]
+
+Et puis évidemment:
+* [ ] Plein d'eau
+* [ ] Des graines, des barres
+* [ ] Le pique-nique
+* [ ] La crème solaire
+* [ ] De quoi avoir chaud si besoin :)
 
 ## Bonus
 * [ ] 1 anneau de sangle
