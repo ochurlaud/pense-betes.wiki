@@ -27,8 +27,8 @@
 * Sangle : 1 ou 2
 * vache : 1
 * machard : 1
-* + les bonus
-* + dégaines et corde
+* (+) les bonus
+* (+) dégaines et corde
 
 ## À penser également 
 ### Nécessaire 
