@@ -1,43 +1,59 @@
 # Grande voie
 
-## Détail 
-* 1 relais par personne :
-  * 1 anneau de sangle,
-  * 2 mousquetons d'ancrage (à vis de préférence) 
-  * 1 mousqueton de vie (à vis obligatoire) 
-* 1 vache par personne (ou un bout de corde ou encore une daisy chain) et 1 ou 2 mousquetons à vis
-* 1 rappel par personne :
-  * 1 mousqueton vis + 8 ou reverso
-  * 1 mousqueton (vis de préférence) et un machard
-  * 1 sangle ou daisy chain
-* 1 système d'assurage:
-  * 2 mousquetons à vis (ça peut être optimisé avec ceux des rappels) 
-  * 1 reverso (ça peut être le même que pour le rappel) 
-* une paire de corde à double par cordée 
-* environ 15 dégaine par cordée 
- * bonus: 
-  * système de remontée sur corde,
-  * système autobloquant de secours
-  * des sangles en plus, des mousquetons en plus
+## La liste
 
-## Total par personne 
-* Mousqueton vis: 7
-* Reverso : 1 (ou 1 système d'assurage + de descente)
-* Sangle : 1 ou 2
-* vache : 1
-* machard : 1
+### Minimum
+
+Par personne: 
+* [ ] 7 mousquetons à vis
+* [ ] 1 reverso (ou 1 système d'assurage réversible + 1 système de descente)
+* [ ] 1 ou 2 anneaux de sangle
+* [ ] 1 vache
+* [ ] 1 machard
+* [ ] 1 baudrier
+* [ ] 1 casque
+* [ ] 1 paire de corde à double (pour la cordée)
+* [ ] N dégaines (pour la cordée)
+* [ ] De la pof
+* [ ] Des chaussons
 * (+) les bonus
-* (+) dégaines et corde
 
-## À penser également 
-### Nécessaire 
-* casque
-* baudrier (quand même !!) 
-* pof (pour les habitués à la résine) 
-* crème solaire
-* sac, poche à eau, un max de barres
-* trousse à pharmacie (1 par cordée) 
+Et évidemment dans le *petit* sac-à-dos:
+* [ ] crème solaire
+* [ ] poche à eau
+* [ ] un max de barres
+* [ ] la [[trousse à pharmacie]] (pour la cordée) 
 
 ### Nécessaire mais moins 
 * appareil photo "perdable"
-* strap pour doigts fragiles
+* strap pour doigts fragile
+* des chaussures légères pour redescendre
+
+### Bonus
+* mousquetons supplémentaires,
+* anneaux de sangles supplémentaires
+* quelques friends et/ou coinceurs
+* autobloquant type [Petzel Basic](https://www.petzl.com/FR/fr/Sport/Bloqueurs/BASIC)
+* talkies-walkies (si si ça se fait!!)
+* ...
+
+## Description détaillée
+* **1 relais par personne** :
+  * [ ] 1 anneau de sangle,
+  * [ ] 2 mousquetons d'ancrage (à vis de préférence) 
+  * [ ] 1 mousqueton de vie (à vis obligatoire) 
+  * [ ] 1 vache (ou un bout de corde) et 1 ou 2 mousquetons à vis (le mieux c'est d'utiliser une double vache)
+* **1 rappel par personne** :
+  * [ ] 1 mousqueton vis + huit ou reverso
+  * [ ] 1 mousqueton (vis de préférence) et un machard
+  * [ ] 1 sangle ou un bout de corde (le mieux c'est d'utiliser une double-vache)
+* **1 système d'assurage par personne**:
+  * [ ] 2 mousquetons à vis (ça peut être optimisé avec ceux des rappels) 
+  * [ ] 1 reverso (ça peut être le même que pour le rappel) 
+* [ ] une paire de cordes à double par cordée
+* [ ] N dégaines par cordée (~ 15)
+* et les bonus: 
+  * système de remontée sur corde
+  * système autobloquant de secours
+  * des sangles en plus, des mousquetons en plus
+  * quelques friends et coinceurs
